@@ -1,0 +1,48 @@
+body {
+    background-color: #523d3d;
+}
+
+h1 {
+    color: snow;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+li:nth-child(1){
+    color: crimson;
+}
+
+li:nth-child(2){
+    color: peachpuff;
+}
+
+li:nth-child(3){
+    color: blue;
+}
+
+li:nth-child(4) {
+    color: mediumspringgreen;
+}
+
+#nyc_time, #beijing_time, #france_time, #brazil_time {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2em;
+    background-color: #000;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 10px;
+    box-shadow: 0 0 10px;
+}
